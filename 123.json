@@ -1,0 +1,46 @@
+[
+  {
+    "bookSourceName": "123小说网",
+    "bookSourceUrl": "https://www.bz8888888888.com",
+    "bookSourceType": 0,
+    "bookSourceGroup": "自制",
+    "enabled": true,
+    "enabledExplore": true,
+    "customOrder": 0,
+    "header": "{\"User-Agent\": \"Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36\"}",
+    "searchUrl": "https://www.bz8888888888.com/s.php,{\n  \"charset\": \"gbk\",\n  \"method\": \"POST\",\n  \"body\": \"objectType=2&type=articlename&s={{key}}\"\n}",
+    "ruleSearch": {
+      "bookList": "div.book-all-list ul li.column-2||div.recommend ul.list li||div.column-list ul.list li",
+      "name": "a.name@text||div.name a@text||a@text",
+      "author": "a.author@text||span@text##\\[|\\]",
+      "bookUrl": "a.name@href||div.name a@href||a@href##^(?!http)##https://www.bz8888888888.com",
+      "lastChapter": "p.update a@text",
+      "coverUrl": "img@src##^(?!http)##https://www.bz8888888888.com"
+    },
+    "exploreUrl": "最近更新::/\n玄幻·奇幻::/fenlei/1_{{page}}.html\n仙侠·武侠::/fenlei/2_{{page}}.html\n都市·言情::/fenlei/3_{{page}}.html\n穿越·历史::/fenlei/4_{{page}}.html\n科幻·灵异::/fenlei/5_{{page}}.html\n藏经阁::/fenlei/6_{{page}}.html\n其他·类别::/fenlei/7_{{page}}.html",
+    "ruleExplore": {
+      "bookList": "div.book-all-list ul li.column-2",
+      "name": "a.name@text",
+      "author": "a.author@text",
+      "bookUrl": "a.name@href##^(?!http)##https://www.bz8888888888.com",
+      "lastChapter": "p.update a@text"
+    },
+    "ruleBookInfo": {
+      "name": "h1@text||div.hd h4@text",
+      "author": "p.info a.author@text||span.author@text",
+      "intro": "div.summary@text||div.intro@text",
+      "coverUrl": "img@src##^(?!http)##https://www.bz8888888888.com",
+      "tocUrl": "a:contains(目录)@href||a:contains(章节)@href"
+    },
+    "ruleToc": {
+      "chapterList": "ul.chapter-list li a||div.listmain dd a||div.chapterlist dd a||ul.list li a",
+      "chapterName": "text",
+      "chapterUrl": "href##^(?!http)##https://www.bz8888888888.com",
+      "nextTocUrl": "a:contains(下一页)@href"
+    },
+    "ruleContent": {
+      "content": "#content@textNodes||div.content@textNodes||div.read-content@textNodes||div#chaptercontent@textNodes",
+      "nextContentUrl": "a:contains(下一页)@href"
+    }
+  }
+]
