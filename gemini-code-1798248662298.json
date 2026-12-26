@@ -1,0 +1,21 @@
+[
+  {
+    "sourceName": "123小说网（最近更新）",
+    "sourceUrl": "https://www.bz8888888888.com/",
+    "sourceGroup": "小说",
+    "sourceIcon": "https://www.bz8888888888.com/favicon.ico",
+    "enabled": true,
+    "enabledCookieJar": false,
+    "customOrder": 0,
+    "header": "{\"User-Agent\": \"Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36\"}",
+    "ruleArticles": "div.book-all-list ul li.column-2",
+    "ruleTitle": "a.name@text",
+    "ruleLink": "a.name@href",
+    "rulePubDate": "p.info@text##.*更新：",
+    "ruleDescription": "p.update a@text",
+    "ruleContent": "body",
+    "singleUrl": false,
+    "enableJs": true,
+    "loadWithBaseUrl": true
+  }
+]
